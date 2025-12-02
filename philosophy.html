@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order of the Jedi - Philosophy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .tenet-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .code-comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .code-version {
+            background: rgba(5, 11, 20, 0.6);
+            padding: 2rem;
+            border-radius: 8px;
+            border: 1px solid var(--color-glass-border);
+        }
+
+        .code-line {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: var(--color-primary);
+        }
+
+        .meditation-box {
+            background: linear-gradient(135deg, rgba(46, 103, 248, 0.1), rgba(46, 248, 160, 0.1));
+            padding: 3rem;
+            border-radius: 8px;
+            text-align: center;
+            margin-top: 2rem;
+            border: 1px solid var(--color-glass-border);
+        }
+
+        .meditation-text {
+            font-style: italic;
+            font-size: 1.2rem;
+            line-height: 2;
+            margin-bottom: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .code-comparison {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="starfield"></div>
+
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">ORDER OF THE JEDI</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="philosophy.html" class="active">Philosophy</a></li>
+                <li><a href="teachings.html">Teachings</a></li>
+                <li><a href="path.html">The Path</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" style="padding: 4rem 2rem;">
+        <div class="container">
+            <h1 class="glow-text">Foundational Pillars</h1>
+            <p>The Three Tenets, The Jedi Code, and The Meditation</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section id="tenets">
+            <h2>The Three Tenets</h2>
+            <p style="margin-bottom: 2rem;">The building blocks of personal development.</p>
+
+            <div class="tenet-grid">
+                <div class="card">
+                    <h3 style="color: var(--color-secondary);">Focus</h3>
+                    <p>The art of pruning the irrelevant and pouring the best of your mind into what you are doing.</p>
+                </div>
+                <div class="card">
+                    <h3 style="color: var(--color-secondary);">Knowledge</h3>
+                    <p>Acquired by focusing on the task at hand. It is the raw material of understanding.</p>
+                </div>
+                <div class="card">
+                    <h3 style="color: var(--color-secondary);">Wisdom</h3>
+                    <p>The sound application of accrued knowledge and experience through patient, good judgment.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="code" style="margin-top: 4rem;">
+            <h2>The Jedi Code</h2>
+            <p>Two distinct but complementary versions guiding the Jedi to inner peace.</p>
+
+            <div class="code-comparison">
+                <div class="code-version">
+                    <h3 style="font-size: 1.2rem; margin-bottom: 1.5rem; color: var(--color-text);">The Orthodox Code
+                    </h3>
+                    <div class="code-line">Emotion, yet Peace.</div>
+                    <div class="code-line">Ignorance, yet Knowledge.</div>
+                    <div class="code-line">Passion, yet Serenity.</div>
+                    <div class="code-line">Chaos, yet Harmony.</div>
+                    <div class="code-line">Death, yet the Force.</div>
+                </div>
+                <div class="code-version">
+                    <h3 style="font-size: 1.2rem; margin-bottom: 1.5rem; color: var(--color-text);">The Transcendental
+                        Code</h3>
+                    <div class="code-line">There is no Emotion, there is Peace.</div>
+                    <div class="code-line">There is no Ignorance, there is Knowledge.</div>
+                    <div class="code-line">There is no Passion, there is Serenity.</div>
+                    <div class="code-line">There is no Chaos, there is Harmony.</div>
+                    <div class="code-line">There is no Death, there is the Force.</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="meditation" style="margin-top: 4rem;">
+            <h2>The Jedi Meditation</h2>
+            <div class="meditation-box">
+                <div class="meditation-text">
+                    "I am a Jedi, an instrument of peace;<br>
+                    Where there is hatred I shall bring love; Where there is injury, pardon;<br>
+                    Where there is doubt, faith; Where there is despair, hope;<br>
+                    Where there is darkness, light; And where there is sadness, joy.<br><br>
+
+                    I am a Jedi.<br>
+                    I shall never seek so much to be consoled as to console;<br>
+                    To be understood as to understand; To be loved as to love;<br>
+                    For it is in giving that we receive;<br>
+                    It is in pardoning that we are pardoned;<br>
+                    And it is in dying that we are born to eternal life.<br><br>
+
+                    The Force is with me always, for I am a Jedi."
+                </div>
+                <p style="font-size: 0.9rem; opacity: 0.7;">Adopted from the Prayer of St. Francis of Assisi</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> Order of the Jedi. May the Force be with you.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

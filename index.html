@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order of the Jedi - Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;700&family=Pathway+Gothic+One&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div id="starfield"></div>
+
+    <!-- Opening Crawl -->
+    <div id="intro" class="star-wars-intro">
+        <div class="crawl-content">
+            <div class="crawl-title">
+                <p>Episode I</p>
+                <h1>The Path of the Jedi</h1>
+            </div>
+            <div class="crawl-text">
+                <p>
+                    From the archives of our Order, this compendium distills the timeless principles that have guided
+                    Jedi for generations. At the heart of our philosophy is Jediism, a religion founded upon the
+                    observance of the Force, a ubiquitous and metaphysical power believed to be the underlying,
+                    fundamental nature of the universe.
+                </p>
+                <p>
+                    While its philosophies are inspired by and find their roots in the epic space opera "Star Wars,"
+                    Jediism is a distinct religion in and of itself. It is crucial to clarify this distinction:
+                    adherents of Jediism, known as Jedi, do not worship George Lucas, the fictional narrative, or its
+                    characters.
+                </p>
+                <p>
+                    Rather, the religion accepts myth as a practical and powerful means of conveying philosophies that
+                    are directly applicable to real life. This compendium serves as a comprehensive overview of the core
+                    beliefs, foundational teachings, and actionable practices of the Jedi Order, offering a structured
+                    guide for those who wish to understand and embrace this way of life.
+                </p>
+            </div>
+        </div>
+        <button id="skip-btn" class="skip-btn">Skip Intro</button>
+    </div>
+
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">ORDER OF THE JEDI</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="philosophy.html">Philosophy</a></li>
+                <li><a href="teachings.html">Teachings</a></li>
+                <li><a href="path.html">The Path</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1 class="glow-text">The Path of the Jedi</h1>
+            <p>A Formal Compendium of the Jedi Order's Teachings and Practices</p>
+            <a href="philosophy.html" class="btn">Begin the Journey</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="intro">
+            <div class="card">
+                <h2>Understanding Jediism</h2>
+                <p>
+                    From the archives of our Order, this compendium distills the timeless principles that have guided
+                    Jedi for generations.
+                    At the heart of our philosophy is Jediism, a religion founded upon the observance of the Force, a
+                    ubiquitous and metaphysical power
+                    believed to be the underlying, fundamental nature of the universe.
+                </p>
+            </div>
+        </section>
+
+        <section class="core-beliefs">
+            <h2>The Core Beliefs</h2>
+            <p style="margin-bottom: 2rem; color: rgba(224, 230, 237, 0.7);">Our unwavering commitment to compassion,
+                reason, and the sanctity of all life.</p>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>The Force</h3>
+                    <p>We believe in the Force, and in the inherent worth of all life within it.</p>
+                </div>
+                <div class="card">
+                    <h3>Sanctity of Life</h3>
+                    <p>We believe in the sanctity of the human person. We oppose the use of torture and cruel or unusual
+                        punishment, including the death penalty.</p>
+                </div>
+                <div class="card">
+                    <h3>Reason & Compassion</h3>
+                    <p>We believe in a society governed by laws grounded in reason and compassion, not in fear or
+                        prejudice.</p>
+                </div>
+                <div class="card">
+                    <h3>Equality</h3>
+                    <p>We believe in a society that does not discriminate on the basis of sexual orientation or
+                        circumstances of birth such as gender, ethnicity and national origin.</p>
+                </div>
+                <div class="card">
+                    <h3>Reciprocity</h3>
+                    <p>We believe in the ethic of reciprocity, and how moral concepts are not absolute but vary by
+                        culture, religion, and over time.</p>
+                </div>
+                <div class="card">
+                    <h3>Spiritual Growth</h3>
+                    <p>We believe in the positive influence of spiritual growth and awareness on society.</p>
+                </div>
+                <div class="card">
+                    <h3>Freedom of Conscience</h3>
+                    <p>We believe in the importance of freedom of conscience and self-determination within religious,
+                        political and other structures.</p>
+                </div>
+                <div class="card">
+                    <h3>Separation of Powers</h3>
+                    <p>We believe in the separation of religion and government and the freedoms of speech, association,
+                        and expression.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> Order of the Jedi. May the Force be with you.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
